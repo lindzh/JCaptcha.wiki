@@ -1,0 +1,3 @@
+Welcome to the JCaptcha wiki!
+
+https://jcaptcha.atlassian.net/wiki/display/general/5+minutes+application+integration+tutorial
